@@ -279,7 +279,7 @@ if ( ! class_exists( 'WP_Revision_List_Settings' ) ) {
 		public function section_header( $args ) {
 
 			switch ( $args['id'] ) {
-				case 'help';
+				case 'help':
 					include_once 'partials/admin-help.php';
 					break;
 			}
